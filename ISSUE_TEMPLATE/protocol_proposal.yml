@@ -1,0 +1,35 @@
+name: Protocol proposal (RFC)
+description: Propose a change to the Reef Protocol specification
+labels: ["protocol", "rfc"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Protocol changes follow the RFC process.
+        See rfcs/README.md in the reef-protocol repo for details.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One paragraph describing the proposed change.
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Why is this change needed?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Detailed proposal
+    validations:
+      required: true
+  - type: textarea
+    id: drawbacks
+    attributes:
+      label: Drawbacks and alternatives
+    validations:
+      required: false
